@@ -20,6 +20,20 @@
       }
     },
     {
+      "name": "descodes-pack-starter",
+      "description": "Génère un site vitrine client du \"Pack Starter\" DesCodes — site one-page Next.js 15.5+/TypeScript/Tailwind v4, sécurisé et conforme RGPD/LCEN par défaut",
+      "author": {
+        "name": "batoucode"
+      },
+      "category": "web",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/batoucode/Claude-skill-syncro.git",
+        "path": "plugins/descodes-pack-starter",
+        "ref": "main"
+      }
+    },
+    {
       "name": "legal-pages",
       "description": "Génère automatiquement les pages légales (mentions légales, politique de confidentialité, CGV) conformes pour les sites web clients DesCodes",
       "author": {
