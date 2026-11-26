@@ -21,7 +21,7 @@
     },
     {
       "name": "descodes-pack-starter",
-      "description": "Génère un site vitrine client du \"Pack Starter\" DesCodes — site one-page Next.js 15.5+/TypeScript/Tailwind v4, sécurisé et conforme RGPD/LCEN par défaut",
+      "description": "OBSOLÈTE — remplacée par descodes-pack-site. Conservée pour référence historique uniquement.",
       "author": {
         "name": "batoucode"
       },
@@ -30,6 +30,20 @@
         "source": "git-subdir",
         "url": "https://github.com/batoucode/Claude-skill-syncro.git",
         "path": "plugins/descodes-pack-starter",
+        "ref": "main"
+      }
+    },
+    {
+      "name": "descodes-pack-site",
+      "description": "Génère un site vitrine client DesCodes au choix parmi 3 packs (Starter/Business/Premium) — Next.js 15.5+/TypeScript/Tailwind v4, sécurisé et conforme RGPD/LCEN par défaut, même base commune pour les 3 formules",
+      "author": {
+        "name": "batoucode"
+      },
+      "category": "web",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/batoucode/Claude-skill-syncro.git",
+        "path": "plugins/descodes-pack-site",
         "ref": "main"
       }
     },

@@ -1,9 +1,21 @@
 ---
 name: descodes-pack-starter
-description: Génère un site vitrine client du "Pack Starter" DesCodes — site one-page Next.js 15.5+/TypeScript/Tailwind v4, sécurisé et conforme RGPD/LCEN par défaut. Déclencher systématiquement dès que Batou demande de créer/générer un site pour un client en mentionnant "pack starter", "site starter", "formule starter", ou un site vitrine one-page simple (1 page + mentions légales + politique de confidentialité), même sans dire explicitement "starter" si le besoin décrit correspond (petit artisan/TPE, budget serré, site simple de présentation). Ne pas utiliser pour les formules Business ou Premium (skills séparées) ni pour un site multi-pages complexe.
+description: "OBSOLÈTE — remplacée par la skill `descodes-pack-site`, qui couvre les 3 packs (Starter/Business/Premium) sur une base commune. Ne plus déclencher cette skill pour une nouvelle demande : utiliser `descodes-pack-site` à la place, qui redemande le pack si besoin. Ce fichier est conservé uniquement comme référence historique du contenu Starter (repris dans descodes-pack-site/references/pack-starter.md et base-commune.md)."
 ---
 
-# Pack Starter DesCodes — génération de site client
+# ⚠️ OBSOLÈTE — voir `descodes-pack-site`
+
+Cette skill a été remplacée par **`descodes-pack-site`** (même repo, dossier
+`plugins/descodes-pack-site/`), qui gère les 3 packs DesCodes (Starter, Business, Premium) sur
+une seule base commune, avec un choix de pack explicite au lieu de skills séparées par formule.
+
+Ne plus utiliser cette skill pour une nouvelle demande. Le contenu ci-dessous est conservé pour
+mémoire ; il a été repris et réorganisé dans `descodes-pack-site/references/base-commune.md` et
+`descodes-pack-site/references/pack-starter.md`.
+
+---
+
+# Pack Starter DesCodes — génération de site client (contenu historique)
 
 Génère un site vitrine **one-page** Next.js pour un client du Pack Starter DesCodes. Le livrable doit être sécurisé et conforme (RGPD/LCEN) **par défaut, sans que Batou ait à le redemander**.
 
