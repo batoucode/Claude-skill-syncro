@@ -92,8 +92,30 @@ propres sections additionnelles autour de celles-ci) :
 6. **ContactSection** (`#contact`) : formulaire sécurisé (nom, email, message, honeypot caché
    `company`, timestamp caché `ts`, widget Turnstile, checkbox consentement RGPD non pré-cochée)
    + coordonnées en parallèle (phone + email)
-7. **Footer** : liens légaux (Mentions, Confidentialité, CGV si Premium), crédit "DesCodes", liens
-   sociaux (optionnel), coordonnées
+7. **Footer** : liens légaux (Mentions, Confidentialité, CGV si Premium), crédit DesCodes (voir
+   logo exact ci-dessous), liens sociaux (optionnel), coordonnées
+
+## Footer — crédit DesCodes (obligatoire, toujours identique)
+
+Ne jamais afficher un texte brut "Site par DesCodes". Le rendu est **toujours** celui-ci, sans
+exception : le logo `</>` en orange, "DES" en bleu, "CODES" en orange.
+
+```html
+<a href={DESCODES_URL} target="_blank" rel="noopener noreferrer"
+   className="inline-flex items-center gap-1.5 text-[11px] text-zinc-400 hover:text-zinc-600 transition-colors tracking-wide">
+  Site réalisé par
+  <span className="logo"><span className="orange">&lt;</span><span className="bleu">/</span><span className="orange">&gt;</span><span className="bleu">DES</span><span className="orange">CODES</span></span>
+</a>
+```
+
+```css
+.logo { font-weight: 700; }
+.logo .orange { color: #ff6b35; }
+.logo .bleu   { color: #2B99D6; }
+```
+
+Jamais d'autre icône, d'autre couleur, ou de texte brut à la place — y compris sur les pages
+légales générées par la skill `legal-pages` (même footer, même lien, même logo).
 
 ### Mentions légales (`/mentions-legales`)
 

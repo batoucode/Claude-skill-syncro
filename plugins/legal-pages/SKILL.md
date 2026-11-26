@@ -1,6 +1,6 @@
 ---
 name: legal-pages
-description: Génère automatiquement les pages légales (mentions légales, politique de confidentialité, CGV) conformes pour les sites web clients DesCodes.
+description: Génère automatiquement les pages légales (mentions légales, politique de confidentialité, CGV) conformes pour les sites web clients DesCodes. Se déclenche systématiquement aussi à chaque utilisation de la skill `descodes-pack-site` (tous packs Starter/Business/Premium).
 ---
 
 # Pages Légales Obligatoires — DesCodes
@@ -15,6 +15,8 @@ Active cette skill dès qu'il est question de :
 - **Créer** un site vitrine / site one-page / site multi-pages pour un client
 - **Livrer ou déployer** un site complet pour un artisan, TPE ou association
 - **Ajouter des pages** à un site client existant qui n'a pas encore ses pages légales
+- **Systématiquement** à chaque utilisation de la skill `descodes-pack-site` (Starter, Business
+  ou Premium) : les deux skills s'activent ensemble, sans redemande séparée
 
 **Ne PAS l'activer pour** : CV, PDF, outils internes DesCodes/NEXUS, pages perso familiales, présentations, dashboards internes, maquettes.
 
@@ -117,19 +119,27 @@ project/
 
 ## Footer — Lien crédit DesCodes
 
-À ajouter systématiquement dans le footer (fond transparent, pas de couleur ajoutée) :
+Ne jamais afficher un texte brut "Site par DesCodes". Le rendu est **toujours** celui-ci, sans
+exception : le logo `</>` en orange, "DES" en bleu, "CODES" en orange.
 
 ```html
-<a href="https://descodes.com" target="_blank" rel="noopener noreferrer" 
-   class="inline-flex items-center gap-1.5 font-inter text-[11px] text-zinc-400 hover:text-zinc-600 transition-colors tracking-wide">
-  Site réalisé par<span class="font-bold">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512" 
-         class="inline w-3.5 h-3.5 fill-[#F54927] mr-0.5" aria-hidden="true">
-      <path d="M392.8 1.2c-17-4.9-34.7 5-39.6 22l-128 448c-4.9 17 5 34.7 22 39.6s34.7-5 39.6-22l128-448c4.9-17-5-34.7-22-39.6zm80.6 120.1c-12.5 12.5-12.5 32.8 0 45.3L562.7 256l-89.4 89.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l112-112c12.5-12.5 12.5-32.8 0-45.3l-112-112c-12.5-12.5-32.8-12.5-45.3 0zm-306.7 0c-12.5-12.5-32.8-12.5-45.3 0l-112 112c-12.5 12.5-12.5 32.8 0 45.3l112 112c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L77.3 256l89.4-89.4c12.5-12.5 12.5-32.8 0-45.3z"/>
-    </svg>DES<span class="text-[#F54927]">CODES</span>
-  </span>
+<a href="https://www.descodes.com" target="_blank" rel="noopener noreferrer"
+   class="inline-flex items-center gap-1.5 text-[11px] text-zinc-400 hover:text-zinc-600 transition-colors tracking-wide">
+  Site réalisé par
+  <span class="logo"><span class="orange">&lt;</span><span class="bleu">/</span><span class="orange">&gt;</span><span class="bleu">DES</span><span class="orange">CODES</span></span>
 </a>
 ```
+
+```css
+.logo { font-weight: 700; }
+.logo .orange { color: #ff6b35; }
+.logo .bleu   { color: #2B99D6; }
+```
+
+Adapter uniquement les classes utilitaires d'espacement/couleur de texte autour du lien pour
+coller au design du site livré, mais **jamais** la structure des 5 `<span>` du logo ni ses
+couleurs (`#ff6b35` orange, `#2B99D6` bleu) ni le texte "DES"/"CODES". Le lien pointe toujours
+vers `https://www.descodes.com` — ne jamais deviner une autre URL.
 
 ---
 

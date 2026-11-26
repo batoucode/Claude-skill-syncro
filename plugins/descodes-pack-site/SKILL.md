@@ -59,7 +59,11 @@ Avant de considérer le site livrable, vérifier fonctionnel + sécurité + lég
 
 ## Notes de contexte DesCodes
 
-- Le footer doit inclure le crédit "DesCodes", avec un lien codé en dur vers `DESCODES_URL = "https://www.descodes.com"` (voir `references/variables-client.md`) — ne jamais deviner cette URL.
+- Le footer doit inclure le crédit DesCodes avec le logo exact `</>DESCODES` (`</>` orange, "DES"
+  bleu, "CODES" orange — jamais de texte brut), lien codé en dur vers
+  `DESCODES_URL = "https://www.descodes.com"` (voir `references/variables-client.md` et
+  `references/base-commune.md` pour le HTML/CSS exact) — ne jamais deviner cette URL ni improviser
+  une autre présentation du logo.
 - La skill `legal-pages` s'applique déjà pour générer les pages légales de façon systématique — vérifier qu'il n'y a pas de doublon de logique entre les deux skills ; en cas de doublon, privilégier le contenu légal détaillé de cette skill (plus complet : médiateur, RLL, RCP, CGV).
 - Charte UI/UX et cohérence visuelle avec les autres livrables DesCodes : skills `batoucode-style` / `ui-ux-pro-max` si besoin d'exploration design.
 - Déploiement : utiliser la skill `vercel-deploy` une fois le site généré, si Batou demande une mise en ligne.
